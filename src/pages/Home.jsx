@@ -59,7 +59,7 @@ function Home() {
       <section className="landing-hero">
         <div className="hero-copy">
           <p className="eyebrow">Personal cinema tracker</p>
-          <h1>CineLog turns movie nights into a library you actually remember.</h1>
+          <h1>We turns movie nights into a library you actually remember.</h1>
           <p className="hero-subtitle">
             Search films, save them to your watchlist, rate what you watched, and
             keep thoughtful reviews in one polished place.
